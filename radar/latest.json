@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T13:39:17.089Z",
+ "generatedAt": "2026-11-29T21:53:02.456Z",
  "criteria": {
   "districts": [
    "VIII",
@@ -46,17 +46,6 @@
    "street": "Sobieski Janos Utca",
    "priceFt": 180000,
    "firstSeen": "2026-11-20T13:23:38.087Z",
-   "initial": false
-  },
-  {
-   "id": "785611",
-   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIV-kerulet-bolgarkertesz-utca-52m2-2-szoba_785611",
-   "district": "XIV",
-   "m2": 52,
-   "rooms": "2",
-   "street": "Bolgarkertesz Utca",
-   "priceFt": 200000,
-   "firstSeen": "2026-11-15T19:53:22.471Z",
    "initial": false
   }
  ]
