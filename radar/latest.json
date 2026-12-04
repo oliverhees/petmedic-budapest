@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:26:16.200Z",
+ "generatedAt": "2026-12-04T22:05:22.748Z",
  "criteria": {
   "districts": [
    "VIII",
@@ -24,17 +24,6 @@
    "street": "Lujza Utca",
    "priceFt": 170000,
    "firstSeen": "2026-11-26T23:10:58.944Z",
-   "initial": false
-  },
-  {
-   "id": "785794",
-   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-IX-kerulet-sobieski-janos-utca-30m2-1-szoba_785794",
-   "district": "IX",
-   "m2": 30,
-   "rooms": "1",
-   "street": "Sobieski Janos Utca",
-   "priceFt": 180000,
-   "firstSeen": "2026-11-20T13:23:38.087Z",
    "initial": false
   }
  ]
