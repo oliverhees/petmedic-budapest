@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T13:48:23.231Z",
+ "generatedAt": "2026-12-06T21:59:54.038Z",
  "criteria": {
   "districts": [
    "VIII",
@@ -12,9 +12,20 @@
   "minM2": 25,
   "maxM2": 60
  },
- "newCount": 0,
- "totalMatching": 16,
+ "newCount": 1,
+ "totalMatching": 17,
  "items": [
+  {
+   "id": "785927",
+   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIII-kerulet-hegedus-gyula-utca-34m2-1-szoba_785927",
+   "district": "XIII",
+   "m2": 34,
+   "rooms": "1",
+   "street": "Hegedus Gyula Utca",
+   "priceFt": 199000,
+   "firstSeen": "2026-12-06T21:59:54.038Z",
+   "initial": false
+  },
   {
    "id": "785973",
    "url": "https://www.alberlet.hu/kiado-alberlet/budapest-VIII-kerulet-lujza-utca-26m2-1-szoba_785973",
