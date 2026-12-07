@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T21:59:54.038Z",
+ "generatedAt": "2026-12-07T15:55:55.611Z",
  "criteria": {
   "districts": [
    "VIII",
@@ -12,9 +12,31 @@
   "minM2": 25,
   "maxM2": 60
  },
- "newCount": 1,
- "totalMatching": 17,
+ "newCount": 2,
+ "totalMatching": 16,
  "items": [
+  {
+   "id": "786324",
+   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIII-kerulet-parkany-utca-35m2-2-szoba_786324",
+   "district": "XIII",
+   "m2": 35,
+   "rooms": "2",
+   "street": "Parkany Utca",
+   "priceFt": 200000,
+   "firstSeen": "2026-12-07T15:55:55.611Z",
+   "initial": false
+  },
+  {
+   "id": "786321",
+   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-VIII-kerulet-horanszky-utca-30m2-1-szoba_786321",
+   "district": "VIII",
+   "m2": 30,
+   "rooms": "1",
+   "street": "Horanszky Utca",
+   "priceFt": 220000,
+   "firstSeen": "2026-12-07T15:55:55.611Z",
+   "initial": false
+  },
   {
    "id": "785927",
    "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIII-kerulet-hegedus-gyula-utca-34m2-1-szoba_785927",
