@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T15:55:55.611Z",
+ "generatedAt": "2026-12-08T03:41:54.861Z",
  "criteria": {
   "districts": [
    "VIII",
@@ -12,9 +12,20 @@
   "minM2": 25,
   "maxM2": 60
  },
- "newCount": 2,
- "totalMatching": 16,
+ "newCount": 1,
+ "totalMatching": 17,
  "items": [
+  {
+   "id": "786348",
+   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIX-kerulet-jahn-ferenc-utca-38m2-1-szoba_786348",
+   "district": "XIX",
+   "m2": 38,
+   "rooms": "1",
+   "street": "Jahn Ferenc Utca",
+   "priceFt": 180000,
+   "firstSeen": "2026-12-08T03:41:54.861Z",
+   "initial": false
+  },
   {
    "id": "786324",
    "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIII-kerulet-parkany-utca-35m2-2-szoba_786324",
