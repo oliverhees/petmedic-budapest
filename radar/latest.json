@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T00:53:13.919Z",
+ "generatedAt": "2026-12-10T19:58:15.199Z",
  "criteria": {
   "districts": [
    "VIII",
@@ -12,9 +12,31 @@
   "minM2": 25,
   "maxM2": 60
  },
- "newCount": 1,
- "totalMatching": 17,
+ "newCount": 2,
+ "totalMatching": 16,
  "items": [
+  {
+   "id": "786498",
+   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIV-kerulet-francia-ut-55m2-2-szoba_786498",
+   "district": "XIV",
+   "m2": 55,
+   "rooms": "2",
+   "street": "Francia Ut",
+   "priceFt": 200000,
+   "firstSeen": "2026-12-10T19:58:15.199Z",
+   "initial": false
+  },
+  {
+   "id": "786461",
+   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-IX-kerulet-gyali-ut-33m2-1-szoba_786461",
+   "district": "IX",
+   "m2": 33,
+   "rooms": "1",
+   "street": "Gyali Ut",
+   "priceFt": 199000,
+   "firstSeen": "2026-12-10T19:58:15.199Z",
+   "initial": false
+  },
   {
    "id": "786403",
    "url": "https://www.alberlet.hu/kiado-alberlet/budapest-VIII-kerulet-orczy-ut-30m2-1-szoba_786403",
@@ -24,17 +46,6 @@
    "street": "Orczy Ut",
    "priceFt": 190000,
    "firstSeen": "2026-12-09T00:53:13.919Z",
-   "initial": false
-  },
-  {
-   "id": "786348",
-   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIX-kerulet-jahn-ferenc-utca-38m2-1-szoba_786348",
-   "district": "XIX",
-   "m2": 38,
-   "rooms": "1",
-   "street": "Jahn Ferenc Utca",
-   "priceFt": 180000,
-   "firstSeen": "2026-12-08T03:41:54.861Z",
    "initial": false
   },
   {
@@ -57,28 +68,6 @@
    "street": "Horanszky Utca",
    "priceFt": 220000,
    "firstSeen": "2026-12-07T15:55:55.611Z",
-   "initial": false
-  },
-  {
-   "id": "785927",
-   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIII-kerulet-hegedus-gyula-utca-34m2-1-szoba_785927",
-   "district": "XIII",
-   "m2": 34,
-   "rooms": "1",
-   "street": "Hegedus Gyula Utca",
-   "priceFt": 199000,
-   "firstSeen": "2026-12-06T21:59:54.038Z",
-   "initial": false
-  },
-  {
-   "id": "785973",
-   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-VIII-kerulet-lujza-utca-26m2-1-szoba_785973",
-   "district": "VIII",
-   "m2": 26,
-   "rooms": "1",
-   "street": "Lujza Utca",
-   "priceFt": 170000,
-   "firstSeen": "2026-11-26T23:10:58.944Z",
    "initial": false
   }
  ]
