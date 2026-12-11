@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T07:13:27.597Z",
+ "generatedAt": "2026-12-11T21:11:38.956Z",
  "criteria": {
   "districts": [
    "VIII",
@@ -12,9 +12,20 @@
   "minM2": 25,
   "maxM2": 60
  },
- "newCount": 0,
+ "newCount": 1,
  "totalMatching": 16,
  "items": [
+  {
+   "id": "786526",
+   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-VIII-kerulet-benyovszky-moric-utca-44m2-2-szoba_786526",
+   "district": "VIII",
+   "m2": 44,
+   "rooms": "2",
+   "street": "Benyovszky Moric Utca",
+   "priceFt": 220000,
+   "firstSeen": "2026-12-11T21:11:38.956Z",
+   "initial": false
+  },
   {
    "id": "786498",
    "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIV-kerulet-francia-ut-55m2-2-szoba_786498",
