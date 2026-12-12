@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:11:38.956Z",
+ "generatedAt": "2026-12-12T04:37:56.118Z",
  "criteria": {
   "districts": [
    "VIII",
@@ -12,8 +12,8 @@
   "minM2": 25,
   "maxM2": 60
  },
- "newCount": 1,
- "totalMatching": 16,
+ "newCount": 0,
+ "totalMatching": 17,
  "items": [
   {
    "id": "786526",
