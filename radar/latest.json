@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T04:41:59.903Z",
+ "generatedAt": "2026-12-14T14:39:38.385Z",
  "criteria": {
   "districts": [
    "VIII",
@@ -12,9 +12,20 @@
   "minM2": 25,
   "maxM2": 60
  },
- "newCount": 0,
+ "newCount": 1,
  "totalMatching": 17,
  "items": [
+  {
+   "id": "786590",
+   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIV-kerulet-furedi-utca-46m2-2-szoba_786590",
+   "district": "XIV",
+   "m2": 46,
+   "rooms": "2",
+   "street": "Furedi Utca",
+   "priceFt": 219000,
+   "firstSeen": "2026-12-14T14:39:38.385Z",
+   "initial": false
+  },
   {
    "id": "786526",
    "url": "https://www.alberlet.hu/kiado-alberlet/budapest-VIII-kerulet-benyovszky-moric-utca-44m2-2-szoba_786526",
