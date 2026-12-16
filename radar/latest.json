@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T14:37:18.600Z",
+ "generatedAt": "2026-12-16T04:32:59.112Z",
  "criteria": {
   "districts": [
    "VIII",
@@ -15,6 +15,17 @@
  "newCount": 1,
  "totalMatching": 18,
  "items": [
+  {
+   "id": "786643",
+   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIV-kerulet-szentmihalyi-ut-46m2-2-szoba_786643",
+   "district": "XIV",
+   "m2": 46,
+   "rooms": "2",
+   "street": "Szentmihalyi Ut",
+   "priceFt": 210000,
+   "firstSeen": "2026-12-16T04:32:59.112Z",
+   "initial": false
+  },
   {
    "id": "786623",
    "url": "https://www.alberlet.hu/kiado-alberlet/budapest-VIII-kerulet-magdolna-utca-31m2-1-szoba_786623",
@@ -79,17 +90,6 @@
    "street": "Orczy Ut",
    "priceFt": 190000,
    "firstSeen": "2026-12-09T00:53:13.919Z",
-   "initial": false
-  },
-  {
-   "id": "786324",
-   "url": "https://www.alberlet.hu/kiado-alberlet/budapest-XIII-kerulet-parkany-utca-35m2-2-szoba_786324",
-   "district": "XIII",
-   "m2": 35,
-   "rooms": "2",
-   "street": "Parkany Utca",
-   "priceFt": 200000,
-   "firstSeen": "2026-12-07T15:55:55.611Z",
    "initial": false
   },
   {
